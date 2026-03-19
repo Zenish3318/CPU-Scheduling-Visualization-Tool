@@ -1,0 +1,15 @@
+# Build outputs
+*.exe
+*.out
+*.o
+*.obj
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated charts
+*.png
+
+# VS Code/runner temp files
+tempCodeRunnerFile.c
